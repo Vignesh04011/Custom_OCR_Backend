@@ -1,0 +1,9 @@
+torch
+opencv-python
+pdf2image
+numpy
+fpdf
+fastapi
+uvicorn
+tqdm
+python-multipart
